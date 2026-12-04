@@ -16,4 +16,4 @@ Reproduces the predicted protein effects of two HBB gene variants found in my un
 Python, Biopython, matplotlib, Google Colab
 
 ## Notebook
-`HBB_variant_analysis.ipynb`
+`HBB_variant_analysis (1).ipynb`
