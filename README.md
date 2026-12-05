@@ -17,3 +17,6 @@ Python, Biopython, matplotlib, Google Colab
 
 ## Notebook
 `HBB_variant_analysis.ipynb`
+
+## Note
+'This code was generated with assistance from Claude AI' 
